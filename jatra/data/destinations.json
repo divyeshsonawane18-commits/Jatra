@@ -1,0 +1,54 @@
+{
+  "_note": "Sample catalogue for demos. Costs are illustrative estimates in INR, not live prices.",
+  "jaipur": {
+    "name": "Jaipur",
+    "best_months": [10, 11, 12, 1, 2, 3],
+    "daily_cost_per_person": {"budget": {"stay": 1200, "food": 600, "transport": 400},
+                               "comfort": {"stay": 3500, "food": 1200, "transport": 900},
+                               "premium": {"stay": 9000, "food": 2500, "transport": 2000}},
+    "attractions": [
+      {"name": "Amber Fort", "area": "Amer", "hours": 3, "tags": ["history", "architecture"], "entry": 200},
+      {"name": "Nahargarh Fort at sunset", "area": "Amer", "hours": 2, "tags": ["history", "views"], "entry": 200},
+      {"name": "City Palace", "area": "Old City", "hours": 2, "tags": ["history", "architecture"], "entry": 300},
+      {"name": "Hawa Mahal", "area": "Old City", "hours": 1, "tags": ["architecture", "photography"], "entry": 50},
+      {"name": "Jantar Mantar", "area": "Old City", "hours": 1, "tags": ["history", "science"], "entry": 50},
+      {"name": "Johari Bazaar street food walk", "area": "Old City", "hours": 2, "tags": ["food", "shopping"], "entry": 0},
+      {"name": "Albert Hall Museum", "area": "Ram Niwas", "hours": 2, "tags": ["history", "museums"], "entry": 40},
+      {"name": "Chokhi Dhani village dinner", "area": "Outskirts", "hours": 3, "tags": ["food", "culture"], "entry": 1000}
+    ]
+  },
+  "goa": {
+    "name": "Goa",
+    "best_months": [11, 12, 1, 2, 3],
+    "daily_cost_per_person": {"budget": {"stay": 1500, "food": 700, "transport": 500},
+                               "comfort": {"stay": 4500, "food": 1500, "transport": 1000},
+                               "premium": {"stay": 12000, "food": 3000, "transport": 2000}},
+    "attractions": [
+      {"name": "Basilica of Bom Jesus", "area": "Old Goa", "hours": 1, "tags": ["history", "architecture"], "entry": 0},
+      {"name": "Fontainhas Latin Quarter walk", "area": "Panaji", "hours": 2, "tags": ["culture", "photography"], "entry": 0},
+      {"name": "Fort Aguada", "area": "Candolim", "hours": 1, "tags": ["history", "views"], "entry": 0},
+      {"name": "Anjuna flea market", "area": "Anjuna", "hours": 2, "tags": ["shopping", "culture"], "entry": 0},
+      {"name": "Palolem beach day", "area": "South Goa", "hours": 4, "tags": ["beaches", "relax"], "entry": 0},
+      {"name": "Goan seafood trail", "area": "Panaji", "hours": 2, "tags": ["food"], "entry": 0},
+      {"name": "Spice plantation tour", "area": "Ponda", "hours": 3, "tags": ["nature", "food"], "entry": 500},
+      {"name": "Dudhsagar Falls trip", "area": "Mollem", "hours": 6, "tags": ["nature", "adventure"], "entry": 800}
+    ]
+  },
+  "udaipur": {
+    "name": "Udaipur",
+    "best_months": [9, 10, 11, 12, 1, 2, 3],
+    "daily_cost_per_person": {"budget": {"stay": 1300, "food": 600, "transport": 400},
+                               "comfort": {"stay": 4000, "food": 1300, "transport": 900},
+                               "premium": {"stay": 15000, "food": 3000, "transport": 2000}},
+    "attractions": [
+      {"name": "City Palace", "area": "Lake Pichola", "hours": 3, "tags": ["history", "architecture"], "entry": 300},
+      {"name": "Lake Pichola boat ride", "area": "Lake Pichola", "hours": 1, "tags": ["views", "relax"], "entry": 500},
+      {"name": "Jagdish Temple", "area": "Old City", "hours": 1, "tags": ["culture", "architecture"], "entry": 0},
+      {"name": "Bagore Ki Haveli dance show", "area": "Old City", "hours": 1, "tags": ["culture"], "entry": 150},
+      {"name": "Saheliyon ki Bari", "area": "North", "hours": 1, "tags": ["nature", "history"], "entry": 50},
+      {"name": "Sajjangarh Monsoon Palace at sunset", "area": "West Hills", "hours": 2, "tags": ["views", "history"], "entry": 150},
+      {"name": "Rajasthani thali dinner", "area": "Old City", "hours": 2, "tags": ["food"], "entry": 0},
+      {"name": "Fateh Sagar Lake evening walk", "area": "North", "hours": 1, "tags": ["relax", "views"], "entry": 0}
+    ]
+  }
+}

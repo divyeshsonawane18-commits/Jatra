@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jatra"
+version = "0.1.0"
+description = "A multi agent travel planner: intent, destination, budget and itinerary agents coordinated by a planner"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Divyesh Sonawane" }]
+dependencies = []
+
+[project.optional-dependencies]
+llm = ["anthropic>=0.40"]
+
+[project.scripts]
+jatra = "jatra.cli:main"
+
+[tool.setuptools]
+packages = ["jatra"]
+
+[tool.setuptools.package-data]
+jatra = ["data/*.json"]
